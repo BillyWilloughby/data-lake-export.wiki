@@ -52,3 +52,6 @@ echo
 echo Run: "./Build\\ Samples.sh Basic.sql" from the command line in the Samples 
 echo directory to test the Sample extracts.
 ```
+### Running the Script
+You should see something like this when running the script on OSX.
+![Image of Workflow](https://billywilloughby.com/dle/OSX%20Script.png)
